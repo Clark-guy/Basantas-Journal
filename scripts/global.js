@@ -80,3 +80,14 @@ function subscribeNewsletter(){
     window.location.href=url;
 }
 
+//If i were to fix the commentbox style..
+// - trigger on commentbox load (is this possible?)
+// - grab the commentbox element by ID
+// - change the background color / text color
+
+/*
+const commentbox = document.getElementById("commentbox");
+
+commentbox.addEventListener('load', () =>{
+    console.log('loaded!');
+});*/
