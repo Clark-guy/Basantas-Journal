@@ -10,7 +10,8 @@ Middle name, Clark.
  * consider GitHub actions to update neocities
  * A separate page for learning Nepali, somewhat like Jones quiz? Maybe even just link to jones quiz on my site. Would be a nice way to further utilize the dictionary I'm throwing together
    * Either way add more to Nepali dictionary from my textbooks, my notes, etc
-
+ * Center images on blog posts
+ * If I'm bored, redoing / organizing the css would be a good idea. Make different themes, styles, etc
 
 
 ### CODING PRACTICES #####
